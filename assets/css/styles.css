@@ -18,3 +18,12 @@
 .mark,.share{display:none}
 
 .social-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Gentle entry and scroll reveals; content stays visible when JS or motion is unavailable. */
+@media (prefers-reduced-motion:no-preference){
+  .page{animation:page-enter .55s ease-out both}
+  @keyframes page-enter{from{opacity:.86}to{opacity:1}}
+  .js-enabled .reveal-on-scroll{opacity:0;transform:translate3d(0,22px,0);transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform}
+  .js-enabled .reveal-on-scroll.is-visible{opacity:1;transform:translate3d(0,0,0)}
+}
+@media (prefers-reduced-motion:reduce){.js-enabled .reveal-on-scroll{opacity:1!important;transform:none!important;transition:none!important;will-change:auto!important}}

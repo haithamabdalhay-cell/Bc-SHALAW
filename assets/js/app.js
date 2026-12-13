@@ -82,4 +82,33 @@
     hint.hidden = false;
   }
 
+
+  // Reveal contact and business sections as they enter the viewport.
+  var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReducedMotion) {
+    var revealTargets = document.querySelectorAll(
+      '.panel > #save, .panel > section[aria-labelledby="h-contact"], .panel > section[aria-labelledby="h-business"], .panel > section[aria-labelledby="h-social"], .rows li, .business-links li, .social-links li'
+    );
+    document.documentElement.classList.add('js-enabled');
+    revealTargets.forEach(function (target, index) {
+      target.classList.add('reveal-on-scroll');
+      if (target.matches('li')) {
+        target.style.setProperty('--reveal-delay', ((index % 3) * 90) + 'ms');
+      }
+    });
+    if ('IntersectionObserver' in window) {
+      var revealObserver = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { root: null, rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      revealTargets.forEach(function (target) { revealObserver.observe(target); });
+    } else {
+      revealTargets.forEach(function (target) { target.classList.add('is-visible'); });
+    }
+  }
+
 })();

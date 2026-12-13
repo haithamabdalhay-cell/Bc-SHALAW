@@ -27,3 +27,5 @@
   .js-enabled .reveal-on-scroll.is-visible{opacity:1;transform:translate3d(0,0,0)}
 }
 @media (prefers-reduced-motion:reduce){.js-enabled .reveal-on-scroll{opacity:1!important;transform:none!important;transition:none!important;will-change:auto!important}}
+
+.company-logo{display:block;width:78px;height:48px;object-fit:contain;flex:none}.company-logo--wide{width:102px;height:48px}

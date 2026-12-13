@@ -1,14 +1,24 @@
 {
-  "name": "Haitham Abdalhay — Digital Business Card",
-  "short_name": "Haitham",
-  "description": "Marketing Campaigns Manager at Above The Line.",
+  "name": "Shallaw Fadhil — Digital Business Card",
+  "short_name": "Shallaw",
+  "description": "Founder & CEO of AXP Group — AXP Broker, Above The Line, and Denaro Restaurant & Coffee.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0a0a0b",
   "theme_color": "#0a0a0b",
   "icons": [
-    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }

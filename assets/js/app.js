@@ -1,4 +1,4 @@
-/* Haitham Abdalhay — digital business card
+/* Shallaw Fadhil — digital business card
    Share, copy link and save-contact feedback. No dependencies, no network calls. */
 (function () {
   'use strict';
@@ -7,7 +7,7 @@
   var pageUrl = location.href.split('#')[0].split('?')[0];
   var shareData = {
     title: document.title,
-    text: 'Haitham Abdalhay — Marketing Campaigns Manager at Above The Line',
+    text: 'Shallaw Fadhil — Founder & CEO at AXP Group',
     url: pageUrl
   };
 

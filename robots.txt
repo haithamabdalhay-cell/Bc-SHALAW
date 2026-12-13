@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://haithamabdalhay-cell.github.io/Atl/sitemap.xml
+Sitemap: https://haithamabdalhay-cell.github.io/Bc-SHALAW/sitemap.xml
